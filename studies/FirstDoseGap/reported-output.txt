@@ -1,0 +1,65 @@
+=== 1. INPUT INTEGRITY AND DENOMINATOR RECONCILIATION ===
+Input byte length : 3245 (expected 3245)
+Input SHA256      : 40a4a68527878f91117434ff0b648c78d8fb1be6790acdc94372ec05163c351b
+Countries parsed  : 195
+Sum country N     : 129199947
+Published GLOBAL N: 129199946 (diff = +1, allowed <= 100)
+Published GLOBAL D: 115726645, GLOBAL M: 108424250, Global net diff: 7302395
+Point-rate pos sum: 7671945.970 (767194597/100)
+Point-rate rev sum: 369543.680 (9238592/25)
+
+=== 2. SCENARIO MATRIX (EXACT RATIONAL PRIMAL-DUAL VERIFICATION) ===
+Primary (+-0.5pp, Global +-100) | min D-only =  7387893.180 (369394659/50 ) | sumD-GD =     -100.000 | sumM-GM =     +100.000 | STRICTLY > 7,350,000
+Control (+-0.0pp, Fixed integer) | min D-only =  7671945.970 (767194597/100) | sumD-GD =       -4.270 | sumM-GM =      -11.560 | STRICTLY > 7,350,000
+Relaxed (+-0.5pp, No Global row) | min D-only =  6763255.840 (169081396/25 ) | sumD-GD =  -646004.005 | sumM-GM =  +645988.175 | <= 7,350,000
+Stress  (+-1.0pp, Global +-100) | min D-only =  7358282.410 (735828241/100) | sumD-GD =     -100.000 | sumM-GM =     +100.000 | STRICTLY > 7,350,000
+Stress  (+-1.0pp, No Global row) | min D-only =  5938599.900 (59385999/10  ) | sumD-GD = -1292003.740 | sumM-GM = +1291987.910 | <= 7,350,000
+
+=== 3. REVERSE-GAP DRIVERS (MCV1 > DTPCV1) ===
+
+1. IND | N= 22625184 | D=97% M=98% | exact= 226251.840 | +-0.5pp=     0.000 | +-1.0pp=     0.000
+
+2. AGO | N=  1375429 | D=67% M=71% | exact=  55017.160 | +-0.5pp= 41262.870 | +-1.0pp= 27508.580
+
+3. GTM | N=   374472 | D=86% M=90% | exact=  14978.880 | +-0.5pp= 11234.160 | +-1.0pp=  7489.440
+
+4. PRY | N=   133924 | D=82% M=90% | exact=  10713.920 | +-0.5pp=  9374.680 | +-1.0pp=  8035.440
+
+5. KGZ | N=   147953 | D=85% M=92% | exact=  10356.710 | +-0.5pp=  8877.180 | +-1.0pp=  7397.650
+
+6. ARG | N=   504231 | D=80% M=82% | exact=  10084.620 | +-0.5pp=  5042.310 | +-1.0pp=     0.000
+
+7. UZB | N=   901747 | D=98% M=99% | exact=   9017.470 | +-0.5pp=     0.000 | +-1.0pp=     0.000
+
+8. JPN | N=   747129 | D=91% M=92% | exact=   7471.290 | +-0.5pp=     0.000 | +-1.0pp=     0.000
+
+9. AZE | N=   118649 | D=65% M=71% | exact=   7118.940 | +-0.5pp=  5932.450 | +-1.0pp=  4745.960
+
+10. SAU | N=   562036 | D=98% M=99% | exact=   5620.360 | +-0.5pp=     0.000 | +-1.0pp=     0.000
+
+11. BOL | N=   254589 | D=65% M=67% | exact=   5091.780 | +-0.5pp=  2545.890 | +-1.0pp=     0.000
+
+12. LKA | N=   317167 | D=96% M=97% | exact=   3171.670 | +-0.5pp=     0.000 | +-1.0pp=     0.000
+
+13. UKR | N=   219287 | D=95% M=96% | exact=   2192.870 | +-0.5pp=     0.000 | +-1.0pp=     0.000
+
+14. SWZ | N=    28302 | D=84% M=88% | exact=   1132.080 | +-0.5pp=   849.060 | +-1.0pp=   566.040
+
+15. SVN | N=    17189 | D=90% M=94% | exact=    687.560 | +-0.5pp=   515.670 | +-1.0pp=   343.780
+
+16. CRI | N=    50358 | D=97% M=98% | exact=    503.580 | +-0.5pp=     0.000 | +-1.0pp=     0.000
+
+17. CPV | N=     6313 | D=93% M=95% | exact=    126.260 | +-0.5pp=    63.130 | +-1.0pp=     0.000
+
+18. AND | N=      565 | D=98% M=99% | exact=      5.650 | +-0.5pp=     0.000 | +-1.0pp=     0.000
+
+19. NIU | N=       26 | D=95% M=99% | exact=      1.040 | +-0.5pp=     0.780 | +-1.0pp=     0.520
+
+=== 4. COUNTEREXAMPLE BOUNDARIES AND FINAL DECISION ===
+Primary feasible set non-empty : TRUE (195-row certificate + 780-var LP dual verified)
+Primary exact lower/upper bound: 369394659/50 = 7387893.180
+Margin above 7,350,000         : +37893.180
+Active reverse countries (+-0.5): 11 -> AGO,ARG,AZE,BOL,CPV,GTM,KGZ,NIU,PRY,SVN,SWZ
+Breakpoint delta_star (tol=100): 5220129/4391888 = 1.188584 percentage points
+Breakpoint tau_star (delta=0.5): 1904659/100 = 19046.590 global count tolerance
+FINAL DECISION                 : HYPOTHESIS SUPPORTED (lower bound strictly exceeds 7,350,000)
