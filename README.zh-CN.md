@@ -1,0 +1,9 @@
+# 公共卫生数据观察
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
+
+用公开汇总数据核查公共卫生数字。每项研究说明分母、可检验的假设及尚需哪些证据。
+
+## 麻疹与百白破疫苗覆盖率
+
+[730 万的净差，能当作逐人统计吗？](studies/FirstDoseGap/README.zh-CN.md) · 假定同一批儿童且固定全球合计时，报告下界约 738.8 万。两种疫苗接种年龄不同，实际人数有待追踪。
