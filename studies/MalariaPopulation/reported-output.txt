@@ -1,0 +1,62 @@
+=== 1. FROZEN TRANSCRIPT INTEGRITY CHECK ===
+Byte count : 3303 (expected 3303)
+SHA256     : f048493636ba637a93fb79492db0aed6599cf68451d8399ec24e8f751c394941
+Integrity  : PASS
+=== 2. REGIONAL AND GLOBAL RECONCILIATION ===
+AFRO  (units=44): dN24= -71831, dD24=+0, dN25= -74142, dD25=+0
+PAHO  (units=21): dN24=     +0, dD24=+0, dN25=     +0, dD25=+0
+EMRO  (units=14): dN24=     +0, dD24=+0, dN25=     +0, dD25=+0
+EURO  (units= 9): dN24=     +0, dD24=+0, dN25=     +0, dD25=+0
+WPRO  (units=11): dN24=     +0, dD24=+0, dN25=     +0, dD25=+0
+6-Regions minus WORLD : dN24=+0, dD24=+0, dN25=+0, dD25=+0
+Main-100 minus WORLD  : dN24=-71831, dD24=+0, dN25=-74142, dD25=+0
+=== 3. MAIN SAMPLE (100 UNITS) TWO-WAY & SYMMETRIC DECOMPOSITION ===
+World Deaths 2024 -> 2025 : 628073 -> 634050 (net change = +5977)
+Fixed 2024 Pop            : Rate = -9921.561251, Pop(r25) = +15898.561251, Sum = +5977.000000
+Fixed 2025 Pop            : Rate = -10165.802181, Pop(r24) = +16142.802181, Sum = +5977.000000
+Symmetric (Kitagawa)      : Rate = -10043.681716, Pop_sym  = +16020.681716, Sum = +5977.000000
+Exact rational residual   : 0 (max IEEE-754 unit error = 1.592e-11)
+=== 4. SIX-REGION AGGREGATE DECOMPOSITION ===
+6-Region Fixed 2024 Pop   : Rate = -9288.239339, Pop(r25) = +15265.239339
+6-Region Fixed 2025 Pop   : Rate = -9516.659330, Pop(r24) = +15493.659330
+6-Region Symmetric        : Rate = -9402.449334, Pop_sym  = +15379.449334
+Same negative direction?  : True
+AFRO : dD= +6506, r24=53.6247, r25=52.8788, Rate24=-8312.1209, Rate25=-8521.1529
+PAHO : dD=   -53, r24= 0.2454, r25= 0.2096, Rate24=  -55.8542, Rate25=  -56.3430
+EMRO : dD=  -439, r24= 3.7108, r25= 3.5663, Rate24= -842.0539, Rate25= -858.3898
+EURO : dD=    +0, r24= 0.0000, r25= 0.0000, Rate24=   +0.0000, Rate25=   +0.0000
+SEARO: dD=  -339, r24= 0.2648, r25= 0.2395, Rate24= -369.3550, Rate25= -372.5578
+WPRO : dD=  +302, r24= 0.4421, r25= 0.4697, Rate24= +291.1447, Rate25= +291.7842
+=== 5. LEAVE-ONE-OUT (LOO) COUNTEREXAMPLE & MINIMAL FLIPPING SETS ===
+Single-unit flips (Fixed 2024 >= 0) : ['AF-MDG (LOO24=+1388.245302, LOO25=+1418.469500)']
+Single-unit flips (Fixed 2025 >= 0) : ['AF-MDG (LOO24=+1388.245302, LOO25=+1418.469500)']
+All single-unit flipping codes      : ['AF-MDG']
+Unique minimal flipping set (k=1)   : ['AF-MDG']
+Minimal set excluding AF-MDG (Fixed 2024, k=8): ['AF-NGA', 'AF-COD', 'AF-SEN', 'AF-NER', 'EM-PAK', 'AF-MLI', 'AF-MOZ', 'AF-BFA'] -> LOO sum = +31.594181
+Minimal set excluding AF-MDG (Fixed 2025, k=8): ['AF-NGA', 'AF-COD', 'AF-SEN', 'AF-NER', 'EM-PAK', 'AF-MLI', 'AF-MOZ', 'AF-BFA'] -> LOO sum = +43.083917
+Top 10 negative rate-effect units (sorted by Fixed 2024):
+AF-MDG: dD= -11077, Rate24=-11309.8066, Rate25=-11584.2717, LOO24= +1388.2453, LOO25= +1418.4695
+AF-NGA: dD=    +20, Rate24= -3662.8309, Rate25= -3739.1527, LOO24= -6258.7304, LOO25= -6426.6495
+AF-COD: dD=   +771, Rate24= -2668.2953, Rate25= -2755.1304, LOO24= -7253.2659, LOO25= -7410.6718
+AF-SEN: dD=   -763, Rate24=  -780.0794, Rate25=  -798.2083, LOO24= -9141.4819, LOO25= -9367.5939
+AF-NER: dD=    +79, Rate24=  -755.2678, Rate25=  -780.0058, LOO24= -9166.2935, LOO25= -9385.7964
+EM-PAK: dD=   -555, Rate24=  -593.4174, Rate25=  -602.7469, LOO24= -9328.1439, LOO25= -9563.0552
+AF-MLI: dD=   -214, Rate24=  -557.5810, Rate25=  -573.9866, LOO24= -9363.9802, LOO25= -9591.8156
+AF-MOZ: dD=    -13, Rate24=  -470.6312, Rate25=  -484.2193, LOO24= -9450.9300, LOO25= -9681.5829
+AF-BFA: dD=   -210, Rate24=  -465.0525, Rate25=  -475.4362, LOO24= -9456.5088, LOO25= -9690.3660
+AF-UGA: dD=   +104, Rate24=  -407.0277, Rate25=  -418.1753, LOO24= -9514.5335, LOO25= -9747.6269
+Top 10 positive rate-effect units (sorted by Fixed 2024):
+AF-ETH: dD= +15019, Rate24=+14034.6490, Rate25=+14397.2894
+AF-RWA: dD=  +1182, Rate24= +1099.0907, Rate25= +1123.2036
+AF-ZWE: dD=   +852, Rate24=  +828.9834, Rate25=  +844.7525
+WP-IDN: dD=   +248, Rate24=  +237.6667, Rate25=  +239.5391
+AF-SSD: dD=   +241, Rate24=   +83.2487, Rate25=   +84.9590
+WP-SLB: dD=    +85, Rate24=   +77.6262, Rate25=   +79.4689
+AF-NAM: dD=    +60, Rate24=   +58.1354, Rate25=   +59.3380
+AM-VEN: dD=    +18, Rate24=   +17.4768, Rate25=   +17.5453
+AF-BWA: dD=    +12, Rate24=   +11.7921, Rate25=   +11.9837
+AM-PAN: dD=     +4, Rate24=    +3.9513, Rate25=    +4.0000
+=== 6. DENOMINATOR RESIDUAL BOUND & FINAL HYPOTHESIS VERDICT ===
+Omitted 0-death AFRO residual unit contribution : +0.000000 (both years 0 deaths)
+Max perturbation if residual merged into 1 AF-  : dRate24=0.660330, dRate25=0.704482
+Pre-frozen hypothesis verdict                   : REFUTED (FALSIFIED BY SINGLE-UNIT LOO: AF-MDG)
